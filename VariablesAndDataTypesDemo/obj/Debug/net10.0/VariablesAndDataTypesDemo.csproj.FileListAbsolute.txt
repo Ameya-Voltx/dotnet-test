@@ -1,0 +1,14 @@
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\bin\Debug\net10.0\VariablesAndDataTypesDemo.exe
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\bin\Debug\net10.0\VariablesAndDataTypesDemo.deps.json
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\bin\Debug\net10.0\VariablesAndDataTypesDemo.runtimeconfig.json
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\bin\Debug\net10.0\VariablesAndDataTypesDemo.dll
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\bin\Debug\net10.0\VariablesAndDataTypesDemo.pdb
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.AssemblyInfoInputs.cache
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.AssemblyInfo.cs
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.csproj.CoreCompileInputs.cache
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.dll
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\refint\VariablesAndDataTypesDemo.dll
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.pdb
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\VariablesAndDataTypesDemo.genruntimeconfig.cache
+C:\Users\ameya.shingane\dotnet\VariablesAndDataTypesDemo\obj\Debug\net10.0\ref\VariablesAndDataTypesDemo.dll

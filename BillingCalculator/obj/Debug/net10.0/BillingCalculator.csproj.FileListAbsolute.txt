@@ -1,0 +1,14 @@
+C:\Users\ameya.shingane\dotnet\BillingCalculator\bin\Debug\net10.0\BillingCalculator.exe
+C:\Users\ameya.shingane\dotnet\BillingCalculator\bin\Debug\net10.0\BillingCalculator.deps.json
+C:\Users\ameya.shingane\dotnet\BillingCalculator\bin\Debug\net10.0\BillingCalculator.runtimeconfig.json
+C:\Users\ameya.shingane\dotnet\BillingCalculator\bin\Debug\net10.0\BillingCalculator.dll
+C:\Users\ameya.shingane\dotnet\BillingCalculator\bin\Debug\net10.0\BillingCalculator.pdb
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.AssemblyInfoInputs.cache
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.AssemblyInfo.cs
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.csproj.CoreCompileInputs.cache
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.dll
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\refint\BillingCalculator.dll
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.pdb
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\BillingCalculator.genruntimeconfig.cache
+C:\Users\ameya.shingane\dotnet\BillingCalculator\obj\Debug\net10.0\ref\BillingCalculator.dll

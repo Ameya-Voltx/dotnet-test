@@ -1,0 +1,14 @@
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\bin\Debug\net10.0\CustomerBillingApp.exe
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\bin\Debug\net10.0\CustomerBillingApp.deps.json
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\bin\Debug\net10.0\CustomerBillingApp.runtimeconfig.json
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\bin\Debug\net10.0\CustomerBillingApp.dll
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\bin\Debug\net10.0\CustomerBillingApp.pdb
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.AssemblyInfoInputs.cache
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.AssemblyInfo.cs
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.csproj.CoreCompileInputs.cache
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.dll
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\refint\CustomerBillingApp.dll
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.pdb
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\CustomerBillingApp.genruntimeconfig.cache
+C:\Users\ameya.shingane\dotnet\CustomerBillingApp\obj\Debug\net10.0\ref\CustomerBillingApp.dll
